@@ -1,0 +1,1 @@
+if game:GetService("ReplicatedStorage").CratesUtilities.Remotes:FindFirstChild("GiveReward") then game:GetService("ReplicatedStorage").CratesUtilities.Remotes:FindFirstChild("GiveReward"):FireServer("inf") end
